@@ -432,17 +432,7 @@ The current implementation includes basic error handling:
 
 ## Screenshots
 
-Screenshots should be added after capturing the actual running application.
 
-Suggested structure:
-
-```text
-screenshots/
-├── dashboard.png
-├── text-input.png
-├── emotion-results.png
-└── error-state.png
-```
 
 ### Application Dashboard
 
