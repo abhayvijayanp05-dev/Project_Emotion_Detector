@@ -432,19 +432,24 @@ The current implementation includes basic error handling:
 
 ## Screenshots
 
+## 📸 Application Screenshots
 
 
-### Application Dashboard
+### Joy Detection
+![Joy Detection](screenshots/joy-detection.png)
 
-<!-- Add screenshots/dashboard.png -->
+### Sadness Detection
+![Sadness Detection](screenshots/sadness-detection.png)
 
-### Emotion Analysis Results
+### Anger Detection
+![Anger Detection](screenshots/anger.png)
 
-<!-- Add screenshots/emotion-results.png -->
+### Fear Detection
+![fear Detection](screenshots/fear.png)
 
-### Error Handling Interface
+### Disgust Detection
+![Disgust Detection](screenshots/anger.png)
 
-<!-- Add screenshots/error-state.png -->
 
 ---
 
